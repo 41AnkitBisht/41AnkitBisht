@@ -19,7 +19,7 @@
 ---
 
 ### 🚀 About Me
-Senior Frontend Engineer with **5+ years** of experience building high-performance, scalable web applications. Currently at **PhonePe**, where I focus on delightful user experiences and performance optimization.
+Frontend Engineer with **5+ years** of experience building high-performance, scalable web applications. Currently at **PhonePe**, focusing on delightful user experiences and performance optimization.
 
 **Open to remote opportunities** in the **US, Europe, and Canada** (fully flexible with IST timezone overlap).
 
@@ -31,7 +31,7 @@ Senior Frontend Engineer with **5+ years** of experience building high-performan
 - Designed Server-Driven UI architecture for faster feature delivery
 - Open-source contributor to internal console builder tool (Fabricator)
 
-Previously at Simpl (managed team of 4) and FinBox.
+Previously at Simpl and FinBox.
 
 ---
 
@@ -48,16 +48,9 @@ Vite, Webpack, Docker, Jest, Git, CI/CD, Server-Driven UI, React Three Fiber
 ---
 
 ### 🔥 Featured Projects
-- **[3D Interactive Portfolio](https://41ankitbisht.github.io/3dportfolio/)** – Built with React Three Fiber, Vite & Tailwind (you're viewing the live demo now!)
-- **[Web3 NFT Marketplace](https://github.com/41AnkitBisht)** – Full social NFT creation & selling platform using Mintbase JS SDK
+- **[3D Interactive Portfolio](https://41ankitbisht.github.io/3dportfolio/)** – Built with React Three Fiber, Vite & Tailwind  
+- **[Web3 NFT Marketplace](https://github.com/41AnkitBisht)** – Full social NFT creation & selling platform  
 - **[Opensearch AI Video Editor](https://github.com/41AnkitBisht)** – AI image/video generator with real-time canvas editor
-
----
-
-### 📈 GitHub Stats
-![Ankit's GitHub stats](https://github-readme-stats.vercel.app/api?username=41AnkitBisht&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=41AnkitBisht&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -67,4 +60,4 @@ Vite, Webpack, Docker, Jest, Git, CI/CD, Server-Driven UI, React Three Fiber
 - **Portfolio**: [41ankitbisht.github.io/3dportfolio](https://41ankitbisht.github.io/3dportfolio/)
 - **LeetCode**: [leetcode.com/u/AnkitBisht](https://leetcode.com/u/AnkitBisht/)
 
-Always open to interesting conversations about frontend, performance, 3D web, or collaboration on cool projects! ✨
+Always open to interesting conversations about frontend, performance, 3D web, or collaboration! ✨
