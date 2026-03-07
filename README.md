@@ -49,8 +49,7 @@ Vite, Webpack, Docker, Jest, Git, CI/CD, Server-Driven UI, React Three Fiber
 
 ### 🔥 Featured Projects
 - **[3D Interactive Portfolio](https://41ankitbisht.github.io/3dportfolio/)** – Built with React Three Fiber, Vite & Tailwind  
-- **[Web3 NFT Marketplace](https://github.com/41AnkitBisht)** – Full social NFT creation & selling platform  
-- **[Opensearch AI Video Editor](https://github.com/41AnkitBisht)** – AI image/video generator with real-time canvas editor
+- **[Valorant Themed Game](https://41ankitbisht.github.io/valentine/)** – A valorant themed turn based web game for valentines. 
 
 ---
 
