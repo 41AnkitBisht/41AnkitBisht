@@ -19,9 +19,9 @@
 ---
 
 ### 🚀 About Me
-Frontend Engineer with **5+ years** of experience building high-performance, scalable web applications. Currently at **PhonePe**, focusing on delightful user experiences and performance optimization.
+Frontend Engineer with **6+ years** of experience building high-performance, scalable web applications. Currently at **PhonePe**, focusing on delightful user experiences and performance optimization.
 
-**Open to remote opportunities** in the **US, Europe, and Canada** (fully flexible with IST timezone overlap).
+**Open to remote opportunities** in the **Japan, Netherlands, US, Europe, and Canada** (fully flexible with IST timezone overlap).
 
 ---
 
